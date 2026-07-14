@@ -10,4 +10,5 @@ package com.dereckmarroquin.model;
  */
 public class Usuario {
     
+    
 }
